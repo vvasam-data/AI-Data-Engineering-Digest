@@ -1,6 +1,4 @@
 {
-  "https://medium.com/snowflake/before-you-model-a-single-table-data-modelling-questions-to-ask-for-ai-agents-in-snowflake-ad242d437d16?source=rss----34b6daafc07---4": "2026-10-31T16:32:07.955194+00:00",
-  "https://medium.com/snowflake/budgets-quotas-and-monitors-the-cost-controls-i-map-before-agents-go-wider-7554c3301c4d?source=rss----34b6daafc07---4": "2026-10-31T16:32:07.955194+00:00",
   "https://www.databricks.com/blog/lakebase-branching-cicd-lessons-100-pr-databases": "2026-11-01T17:26:13.281638+00:00",
   "https://www.databricks.com/blog/databricks-and-sap-unleash-end-end-data-ai-capabilities-level-enterprise-ai-transformation": "2026-11-01T17:26:13.281638+00:00",
   "https://www.databricks.com/blog/wealth-management-client-onboarding-needs-more-ai": "2026-11-01T17:26:13.281638+00:00",
@@ -77,5 +75,8 @@
   "https://www.databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents": "2026-11-24T21:44:14.662987+00:00",
   "https://medium.com/snowflake/my-automation-saw-the-broken-pipeline-it-didnt-see-the-decision-98dda7af4f6e?source=rss----34b6daafc07---4": "2026-11-24T21:44:14.662987+00:00",
   "https://medium.com/snowflake/from-scanned-homeowner-tax-records-to-a-governed-ai-agent-entirely-in-sql-8aa4b8fee8f0?source=rss----34b6daafc07---4": "2026-11-26T20:42:58.036234+00:00",
-  "https://www.databricks.com/blog/rethinking-read-replicas-lakebase-architecture": "2026-11-26T20:42:58.036234+00:00"
+  "https://www.databricks.com/blog/rethinking-read-replicas-lakebase-architecture": "2026-11-26T20:42:58.036234+00:00",
+  "https://medium.com/snowflake/we-sized-our-platforms-for-people-who-go-home-at-night-aab221d108bc?source=rss----34b6daafc07---4": "2026-12-01T00:40:01.194055+00:00",
+  "https://medium.com/snowflake/the-fast-and-the-spurious-taming-semantic-drift-a09a0a66735d?source=rss----34b6daafc07---4": "2026-12-01T00:40:01.194055+00:00",
+  "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact": "2026-12-01T00:40:01.194055+00:00"
 }
