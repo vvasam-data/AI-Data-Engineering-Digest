@@ -1,7 +1,4 @@
 {
-  "https://www.databricks.com/blog/lakebase-postgres-now-generally-available-google-cloud": "2026-11-02T21:05:21.613426+00:00",
-  "https://arxiv.org/abs/2610.22731": "2026-11-02T21:05:21.613426+00:00",
-  "https://arxiv.org/abs/2610.41407": "2026-11-02T21:05:21.613426+00:00",
   "https://arxiv.org/abs/2611.00449": "2026-11-03T18:49:38.822209+00:00",
   "https://medium.com/snowflake/cortex-agent-versioning-and-multi-environment-deployment-18cb43e8097e?source=rss----34b6daafc07---4": "2026-11-04T19:06:25.409912+00:00",
   "https://www.databricks.com/blog/declare-and-optimize-unique-constraints-databricks": "2026-11-04T19:06:25.409912+00:00",
@@ -75,5 +72,9 @@
   "https://www.databricks.com/blog/retention-context-trust-turning-observability-data-business-impact": "2026-12-01T00:40:01.194055+00:00",
   "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills": "2026-12-02T09:46:33.498382+00:00",
   "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert": "2026-12-02T09:46:33.498382+00:00",
-  "https://medium.com/snowflake/snowflake-registry-means-three-different-things-heres-the-one-that-changes-how-you-ship-models-6b992922e25a": "2026-12-02T09:46:33.498382+00:00"
+  "https://medium.com/snowflake/snowflake-registry-means-three-different-things-heres-the-one-that-changes-how-you-ship-models-6b992922e25a": "2026-12-02T09:46:33.498382+00:00",
+  "https://www.databricks.com/blog/incremental-rewind-spark-declarative-pipelines": "2026-12-03T14:08:56.185729+00:00",
+  "https://medium.com/snowflake/python-without-the-gil-snowflake-supports-free-threaded-python-3-14t-public-preview-405503ebe130?source=rss----34b6daafc07---4": "2026-12-03T14:08:56.185729+00:00",
+  "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch": "2026-12-03T14:08:56.185729+00:00",
+  "https://arxiv.org/abs/2612.03125": "2026-12-03T14:08:56.185729+00:00"
 }
