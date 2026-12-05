@@ -1,9 +1,4 @@
 {
-  "https://medium.com/snowflake/inside-snowflake-expedition-launch-summary-of-new-features-announced-5b049379fd2b?source=rss----34b6daafc07---4": "2026-11-05T19:15:07.124877+00:00",
-  "https://medium.com/snowflake/before-you-model-a-single-table-data-modelling-questions-to-ask-for-ai-agents-in-snowflake-0ac71edf8172?source=rss----34b6daafc07---4": "2026-11-05T19:15:07.124877+00:00",
-  "https://www.databricks.com/blog/push-based-cdc-unity-catalog-zerobus-ingest-and-debezium": "2026-11-05T19:15:07.124877+00:00",
-  "https://www.databricks.com/blog/introducing-apache-spark-43-now-available-databricks-runtime-19": "2026-11-05T19:15:07.124877+00:00",
-  "https://arxiv.org/abs/2610.36418": "2026-11-05T19:15:07.124877+00:00",
   "https://medium.com/snowflake/query-databricks-lakeflow-pipeline-tables-from-snowflake-without-copying-data-dde301ede202?source=rss----34b6daafc07---4": "2026-11-06T18:41:10.595416+00:00",
   "https://medium.com/snowflake/best-practices-for-scoping-and-organising-snowflake-semantic-views-6e2e2758b538?source=rss----34b6daafc07---4": "2026-11-06T18:41:10.595416+00:00",
   "https://www.databricks.com/blog/real-time-fraud-detection-feature-views": "2026-11-06T18:41:10.595416+00:00",
@@ -75,5 +70,8 @@
   "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents": "2026-12-04T20:05:47.928971+00:00",
   "https://www.databricks.com/blog/efficient-column-updates-add-and-update-columns-10x-faster": "2026-12-04T20:05:47.928971+00:00",
   "https://www.databricks.com/blog/data-driven-approach-ai-governance": "2026-12-04T20:05:47.928971+00:00",
-  "https://arxiv.org/abs/2612.05260": "2026-12-04T20:05:47.928971+00:00"
+  "https://arxiv.org/abs/2612.05260": "2026-12-04T20:05:47.928971+00:00",
+  "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp": "2026-12-05T19:41:07.046755+00:00",
+  "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks": "2026-12-05T19:41:07.046755+00:00",
+  "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code": "2026-12-05T19:41:07.046755+00:00"
 }
