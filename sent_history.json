@@ -1,8 +1,4 @@
 {
-  "https://www.databricks.com/blog/read-dont-copy-replacing-file-and-api-feeds-opensharing-part-1-why": "2026-11-07T17:11:42.117092+00:00",
-  "https://www.databricks.com/blog/read-dont-copy-replacing-file-feeds-opensharing-part-2-how-implement": "2026-11-07T17:11:42.117092+00:00",
-  "https://medium.com/snowflake/shipping-a-data-catalog-app-on-snowflake-app-runtime-notes-from-a-real-build-2fcc74d4e5c0?source=rss----34b6daafc07---4": "2026-11-07T17:11:42.117092+00:00",
-  "https://medium.com/snowflake/enterprise-ml-architecture-making-every-boundary-earn-its-place-c0ffaac36fd4?source=rss----34b6daafc07---4": "2026-11-07T17:11:42.117092+00:00",
   "https://www.databricks.com/blog/accelerate-gpu-training-unity-catalog-tables-ucdataset": "2026-11-09T21:45:22.806564+00:00",
   "https://medium.com/snowflake/who-is-actually-using-your-snowflake-mcp-server-683a6cb543d7?source=rss----34b6daafc07---4": "2026-11-09T21:45:22.806564+00:00",
   "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808": "2026-11-09T21:45:22.806564+00:00",
@@ -69,5 +65,9 @@
   "https://arxiv.org/abs/2612.05260": "2026-12-04T20:05:47.928971+00:00",
   "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp": "2026-12-05T19:41:07.046755+00:00",
   "https://www.databricks.com/blog/how-partners-use-lakebase-postgres-branching-azure-databricks": "2026-12-05T19:41:07.046755+00:00",
-  "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code": "2026-12-05T19:41:07.046755+00:00"
+  "https://www.databricks.com/blog/build-end-end-ml-workflows-genie-code": "2026-12-05T19:41:07.046755+00:00",
+  "https://www.databricks.com/blog/ltap-action-lakebase-postgres-now-supports-real-time-analytics-live-operational-data": "2026-12-08T00:58:42.875327+00:00",
+  "https://www.databricks.com/blog/accelerating-vector-search-lakehouse-vector-optimization": "2026-12-08T00:58:42.875327+00:00",
+  "https://medium.com/snowflake/using-snowflake-semantic-views-as-a-semantic-layer-for-power-bi-fb10802b43d7?source=rss----34b6daafc07---4": "2026-12-08T00:58:42.875327+00:00",
+  "https://medium.com/snowflake/schema-evolution-in-snowflake-how-to-know-when-your-raw-tables-change-50abb93d72d9?source=rss----34b6daafc07---4": "2026-12-08T00:58:42.875327+00:00"
 }
