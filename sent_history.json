@@ -1,7 +1,4 @@
 {
-  "https://www.databricks.com/blog/accelerate-gpu-training-unity-catalog-tables-ucdataset": "2026-11-09T21:45:22.806564+00:00",
-  "https://medium.com/snowflake/who-is-actually-using-your-snowflake-mcp-server-683a6cb543d7?source=rss----34b6daafc07---4": "2026-11-09T21:45:22.806564+00:00",
-  "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808": "2026-11-09T21:45:22.806564+00:00",
   "https://medium.com/snowflake/native-asyncio-comes-to-the-snowflake-python-connector-5941385ac80e?source=rss----34b6daafc07---4": "2026-11-10T19:04:51.448395+00:00",
   "https://arxiv.org/abs/2611.11045": "2026-11-10T19:04:51.448395+00:00",
   "https://arxiv.org/abs/2611.10810": "2026-11-10T19:04:51.448395+00:00",
@@ -74,5 +71,10 @@
   "https://medium.com/snowflake/three-selects-and-a-clone-letting-an-agent-repair-a-snowflake-table-without-touching-it-4217b32773c5?source=rss----34b6daafc07---4": "2026-12-08T22:49:11.596891+00:00",
   "https://www.databricks.com/blog/how-verana-health-accelerated-clinical-research-and-patient-treatments-databricks-genie": "2026-12-08T22:49:11.596891+00:00",
   "https://arxiv.org/abs/2612.09179": "2026-12-08T22:49:11.596891+00:00",
-  "https://arxiv.org/abs/2612.10717": "2026-12-08T22:49:11.596891+00:00"
+  "https://arxiv.org/abs/2612.10717": "2026-12-08T22:49:11.596891+00:00",
+  "https://www.databricks.com/blog/running-real-time-analytics-directly-postgres-storage": "2026-12-10T01:59:04.062513+00:00",
+  "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router": "2026-12-10T01:59:04.062513+00:00",
+  "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing": "2026-12-10T01:59:04.062513+00:00",
+  "https://medium.com/snowflake/one-semantic-view-three-front-doors-trusted-conversational-analytics-on-snowflake-3dea563c22d0": "2026-12-10T01:59:04.062513+00:00",
+  "https://medium.com/snowflake/governed-metrics-for-ai-agents-on-snowflake-8c2b46a6f5b8": "2026-12-10T01:59:04.062513+00:00"
 }
