@@ -1,7 +1,4 @@
 {
-  "https://medium.com/snowflake/native-asyncio-comes-to-the-snowflake-python-connector-5941385ac80e?source=rss----34b6daafc07---4": "2026-11-10T19:04:51.448395+00:00",
-  "https://arxiv.org/abs/2611.11045": "2026-11-10T19:04:51.448395+00:00",
-  "https://arxiv.org/abs/2611.10810": "2026-11-10T19:04:51.448395+00:00",
   "https://medium.com/snowflake/agents-are-code-too-what-i-learned-shipping-a-cortex-agent-through-azure-devops-fab3adae29e8?source=rss----34b6daafc07---4": "2026-11-11T19:01:45.419608+00:00",
   "https://www.databricks.com/blog/unity-catalog-metric-views-now-power-bi-one-unified-governed-semantic-layer-all-your-reporting": "2026-11-11T19:01:45.419608+00:00",
   "https://medium.com/snowflake/is-your-iceberg-catalog-healthy-939dc7817154?source=rss----34b6daafc07---4": "2026-11-11T19:01:45.419608+00:00",
@@ -76,5 +73,10 @@
   "https://www.databricks.com/blog/how-we-cut-our-coding-agent-costs-50-production-unity-gateway-smart-router": "2026-12-10T01:59:04.062513+00:00",
   "https://www.databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing": "2026-12-10T01:59:04.062513+00:00",
   "https://medium.com/snowflake/one-semantic-view-three-front-doors-trusted-conversational-analytics-on-snowflake-3dea563c22d0": "2026-12-10T01:59:04.062513+00:00",
-  "https://medium.com/snowflake/governed-metrics-for-ai-agents-on-snowflake-8c2b46a6f5b8": "2026-12-10T01:59:04.062513+00:00"
+  "https://medium.com/snowflake/governed-metrics-for-ai-agents-on-snowflake-8c2b46a6f5b8": "2026-12-10T01:59:04.062513+00:00",
+  "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai": "2026-12-11T04:59:27.105174+00:00",
+  "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog": "2026-12-11T04:59:27.105174+00:00",
+  "https://medium.com/snowflake/governed-metrics-for-ai-agents-on-snowflake-8c2b46a6f5b8?source=rss----34b6daafc07---4": "2026-12-11T04:59:27.105174+00:00",
+  "https://medium.com/snowflake/jedify-brings-all-your-business-data-into-snowflake-coco-4b3848940b0e?source=rss----34b6daafc07---4": "2026-12-11T04:59:27.105174+00:00",
+  "https://arxiv.org/abs/2612.15333": "2026-12-11T04:59:27.105174+00:00"
 }
