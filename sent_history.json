@@ -1,7 +1,4 @@
 {
-  "https://medium.com/snowflake/agents-are-code-too-what-i-learned-shipping-a-cortex-agent-through-azure-devops-fab3adae29e8?source=rss----34b6daafc07---4": "2026-11-11T19:01:45.419608+00:00",
-  "https://www.databricks.com/blog/unity-catalog-metric-views-now-power-bi-one-unified-governed-semantic-layer-all-your-reporting": "2026-11-11T19:01:45.419608+00:00",
-  "https://medium.com/snowflake/is-your-iceberg-catalog-healthy-939dc7817154?source=rss----34b6daafc07---4": "2026-11-11T19:01:45.419608+00:00",
   "https://medium.com/snowflake/operational-ontology-on-snowflake-from-business-meaning-to-governed-ai-action-6f3ef270d3f2": "2026-11-13T18:57:17.288129+00:00",
   "https://www.databricks.com/blog/dispelling-ltap-myths": "2026-11-13T18:57:17.288129+00:00",
   "https://www.databricks.com/blog/genie-slack-now-generally-available-governed-ai-cowork-right-where-work-happens": "2026-11-13T18:57:17.288129+00:00",
@@ -78,5 +75,10 @@
   "https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog": "2026-12-11T04:59:27.105174+00:00",
   "https://medium.com/snowflake/governed-metrics-for-ai-agents-on-snowflake-8c2b46a6f5b8?source=rss----34b6daafc07---4": "2026-12-11T04:59:27.105174+00:00",
   "https://medium.com/snowflake/jedify-brings-all-your-business-data-into-snowflake-coco-4b3848940b0e?source=rss----34b6daafc07---4": "2026-12-11T04:59:27.105174+00:00",
-  "https://arxiv.org/abs/2612.15333": "2026-12-11T04:59:27.105174+00:00"
+  "https://arxiv.org/abs/2612.15333": "2026-12-11T04:59:27.105174+00:00",
+  "https://medium.com/snowflake/faster-fetches-and-cold-starts-universal-core-driver-benchmarks-ed7618004424": "2026-12-12T04:47:49.792767+00:00",
+  "https://medium.com/snowflake/the-grant-that-revokes-itself-snowflake-temporary-role-grants-are-ga-8d2105af1e32": "2026-12-12T04:47:49.792767+00:00",
+  "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data": "2026-12-12T04:47:49.792767+00:00",
+  "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1": "2026-12-12T04:47:49.792767+00:00",
+  "https://huggingface.co/blog/hf-s3ream": "2026-12-12T04:47:49.792767+00:00"
 }
