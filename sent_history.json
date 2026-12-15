@@ -1,8 +1,4 @@
 {
-  "https://medium.com/snowflake/operational-ontology-on-snowflake-from-business-meaning-to-governed-ai-action-6f3ef270d3f2?source=rss----34b6daafc07---4": "2026-11-14T17:28:54.965859+00:00",
-  "https://www.databricks.com/blog/lakehousert-scale-real-time-analytics-not-your-bill": "2026-11-14T17:28:54.965859+00:00",
-  "https://www.databricks.com/blog/openai-and-databricks-enterprise-ai-your-governed-data": "2026-11-14T17:28:54.965859+00:00",
-  "https://medium.com/snowflake/same-table-different-revenue-apache-ossie-and-snowflake-to-the-rescue-a26e5c99f5c5?source=rss----34b6daafc07---4": "2026-11-14T17:28:54.965859+00:00",
   "https://www.databricks.com/blog/talk-your-clinical-data-unlocking-aws-healthlake-opensharing-and-genie-one": "2026-11-16T21:26:41.067562+00:00",
   "https://www.databricks.com/blog/tabular-foundation-models-databricks-ai-runtime": "2026-11-16T21:26:41.067562+00:00",
   "https://www.databricks.com/blog/build-real-time-next-best-offer-recommender-using-databricks-feature-views": "2026-11-16T21:26:41.067562+00:00",
@@ -79,5 +75,10 @@
   "https://medium.com/snowflake/faster-fetches-and-cold-starts-universal-core-driver-benchmarks-ed7618004424?source=rss----34b6daafc07---4": "2026-12-13T03:34:23.189055+00:00",
   "https://medium.com/snowflake/the-grant-that-revokes-itself-snowflake-temporary-role-grants-are-ga-8d2105af1e32?source=rss----34b6daafc07---4": "2026-12-13T03:34:23.189055+00:00",
   "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4": "2026-12-13T03:34:23.189055+00:00",
-  "https://www.databricks.com/blog/genie-for-financial-services": "2026-12-13T03:34:23.189055+00:00"
+  "https://www.databricks.com/blog/genie-for-financial-services": "2026-12-13T03:34:23.189055+00:00",
+  "https://medium.com/snowflake/snowflake-cortex-code-and-mcp-for-data-engineering-0ab5e0e7351d?source=rss----34b6daafc07---4": "2026-12-15T09:09:17.338586+00:00",
+  "https://medium.com/snowflake/ai-ready-data-starts-with-metadata-automating-dbt-documentation-with-snowflake-cortex-ai-b1eebd0b95a4?source=rss----34b6daafc07---4": "2026-12-15T09:09:17.338586+00:00",
+  "https://www.databricks.com/blog/real-time-speed-real-world-results-whats-new-lakehousert": "2026-12-15T09:09:17.338586+00:00",
+  "https://www.databricks.com/blog/how-implement-data-retention-policies-auto-ttl": "2026-12-15T09:09:17.338586+00:00",
+  "https://medium.com/snowflake/i-tested-snowflake-decision-opus-level-accuracy-at-under-1-of-the-cost-a9931c36da4d?source=rss----34b6daafc07---4": "2026-12-15T09:09:17.338586+00:00"
 }
