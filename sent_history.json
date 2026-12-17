@@ -1,8 +1,4 @@
 {
-  "https://www.databricks.com/blog/talk-your-clinical-data-unlocking-aws-healthlake-opensharing-and-genie-one": "2026-11-16T21:26:41.067562+00:00",
-  "https://www.databricks.com/blog/tabular-foundation-models-databricks-ai-runtime": "2026-11-16T21:26:41.067562+00:00",
-  "https://www.databricks.com/blog/build-real-time-next-best-offer-recommender-using-databricks-feature-views": "2026-11-16T21:26:41.067562+00:00",
-  "https://arxiv.org/abs/2611.18119": "2026-11-16T21:26:41.067562+00:00",
   "https://medium.com/snowflake/treat-llm-output-as-evidence-not-truth-a-production-pattern-for-sentiment-and-ner-43bdbd4bed6e?source=rss----34b6daafc07---4": "2026-11-17T20:14:24.158778+00:00",
   "https://medium.com/snowflake/i-benchmarked-snowflake-postgres-mirroring-for-two-days-here-are-the-numbers-b50eba22b8de?source=rss----34b6daafc07---4": "2026-11-17T20:14:24.158778+00:00",
   "https://www.databricks.com/blog/advancing-catalog-interoperability-unity-catalog-and-google-clouds-borderless-lakehouse": "2026-11-17T20:14:24.158778+00:00",
@@ -87,8 +83,11 @@
   "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4": "2026-12-16T05:24:42.186683+00:00",
   "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai": "2026-12-16T20:36:12.820461+00:00",
   "https://www.databricks.com/blog/introducing-ontology-manager-control-plane-your-enterprise-ontology": "2026-12-16T20:36:12.820461+00:00",
-  "https://medium.com/snowflake/unlocking-hidden-fraud-signals-how-snowflake-cortex-and-chalk-ai-join-warehouse-data-to-payments-33a2672af281": "2026-12-16T20:36:12.820461+00:00",
+  "https://medium.com/snowflake/unlocking-hidden-fraud-signals-how-snowflake-cortex-and-chalk-ai-join-warehouse-data-to-payments-33a2672af281": "2026-12-17T17:27:12.256120+00:00",
   "https://medium.com/snowflake/sequential-analytics-comes-to-snowflake-finding-patterns-in-data-5af5c6576a96": "2026-12-16T20:36:12.820461+00:00",
   "https://arxiv.org/abs/2602.05134": "2026-12-16T20:36:12.820461+00:00",
-  "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": "2026-12-16T20:36:12.820461+00:00"
+  "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": "2026-12-16T20:36:12.820461+00:00",
+  "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake": "2026-12-17T17:27:12.256120+00:00",
+  "https://medium.com/snowflake/snowflake-http-rules-the-hidden-risk-of-create-or-replace-c86e5b74f4b5": "2026-12-17T17:27:12.256120+00:00",
+  "https://arxiv.org/abs/2612.25811": "2026-12-17T17:27:12.256120+00:00"
 }
