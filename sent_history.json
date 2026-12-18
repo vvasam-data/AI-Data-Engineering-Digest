@@ -1,8 +1,4 @@
 {
-  "https://medium.com/snowflake/treat-llm-output-as-evidence-not-truth-a-production-pattern-for-sentiment-and-ner-43bdbd4bed6e?source=rss----34b6daafc07---4": "2026-11-17T20:14:24.158778+00:00",
-  "https://medium.com/snowflake/i-benchmarked-snowflake-postgres-mirroring-for-two-days-here-are-the-numbers-b50eba22b8de?source=rss----34b6daafc07---4": "2026-11-17T20:14:24.158778+00:00",
-  "https://www.databricks.com/blog/advancing-catalog-interoperability-unity-catalog-and-google-clouds-borderless-lakehouse": "2026-11-17T20:14:24.158778+00:00",
-  "https://netflixtechblog.com/engineering-ai-discover-e244944cdc38?source=rss----2615bd06b42e---4": "2026-11-17T20:14:24.158778+00:00",
   "https://www.databricks.com/blog/introducing-unity-gateway-insights": "2026-11-18T19:45:34.617136+00:00",
   "https://www.databricks.com/blog/how-we-raised-databricks-cluster-rate-limits-7.5": "2026-11-18T19:45:34.617136+00:00",
   "https://medium.com/snowflake/from-prompts-to-management-reports-snowflake-html-reports-with-coco-2febecfc5e8c": "2026-11-18T19:45:34.617136+00:00",
@@ -89,5 +85,9 @@
   "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model": "2026-12-16T20:36:12.820461+00:00",
   "https://www.databricks.com/blog/just-in-time-audiences-iterable-databricks-customerlake": "2026-12-17T17:27:12.256120+00:00",
   "https://medium.com/snowflake/snowflake-http-rules-the-hidden-risk-of-create-or-replace-c86e5b74f4b5": "2026-12-17T17:27:12.256120+00:00",
-  "https://arxiv.org/abs/2612.25811": "2026-12-17T17:27:12.256120+00:00"
+  "https://arxiv.org/abs/2612.25811": "2026-12-17T17:27:12.256120+00:00",
+  "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization": "2026-12-18T17:08:44.534976+00:00",
+  "https://medium.com/snowflake/reimagining-media-data-engineering-how-horizon-media-and-snowflake-built-an-agentic-automation-8dd688eba0d8?source=rss----34b6daafc07---4": "2026-12-18T17:08:44.534976+00:00",
+  "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms": "2026-12-18T17:08:44.534976+00:00",
+  "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the": "2026-12-18T17:08:44.534976+00:00"
 }
