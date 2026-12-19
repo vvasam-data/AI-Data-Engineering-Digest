@@ -1,9 +1,4 @@
 {
-  "https://www.databricks.com/blog/introducing-unity-gateway-insights": "2026-11-18T19:45:34.617136+00:00",
-  "https://www.databricks.com/blog/how-we-raised-databricks-cluster-rate-limits-7.5": "2026-11-18T19:45:34.617136+00:00",
-  "https://medium.com/snowflake/from-prompts-to-management-reports-snowflake-html-reports-with-coco-2febecfc5e8c": "2026-11-18T19:45:34.617136+00:00",
-  "https://medium.com/snowflake/building-an-agent-factory-for-data-migrations-a-small-test-with-snowflake-9d4622c8f2c7": "2026-11-18T19:45:34.617136+00:00",
-  "https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse": "2026-11-18T19:45:34.617136+00:00",
   "https://arxiv.org/abs/2611.23629": "2026-11-19T19:45:34.642989+00:00",
   "https://medium.com/snowflake/snowflake-is-moving-the-database-boundary-why-postgres-openflow-and-agents-matter-more-together-a2331da1a745?source=rss----34b6daafc07---4": "2026-11-19T19:45:34.642989+00:00",
   "https://medium.com/snowflake/from-prompts-to-management-reports-snowflake-html-reports-with-coco-2febecfc5e8c?source=rss----34b6daafc07---4": "2026-11-19T19:45:34.642989+00:00",
@@ -89,5 +84,9 @@
   "https://www.databricks.com/blog/accelerating-full-text-search-lakehouse-search-optimization": "2026-12-18T17:08:44.534976+00:00",
   "https://medium.com/snowflake/reimagining-media-data-engineering-how-horizon-media-and-snowflake-built-an-agentic-automation-8dd688eba0d8?source=rss----34b6daafc07---4": "2026-12-18T17:08:44.534976+00:00",
   "https://www.databricks.com/blog/databricks-decisions-api-now-generally-available-28x-faster-and-10x-cheaper-frontier-llms": "2026-12-18T17:08:44.534976+00:00",
-  "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the": "2026-12-18T17:08:44.534976+00:00"
+  "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the": "2026-12-18T17:08:44.534976+00:00",
+  "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable": "2026-12-19T16:16:35.006422+00:00",
+  "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit": "2026-12-19T16:16:35.006422+00:00",
+  "https://medium.com/snowflake/snowflake-http-rules-the-hidden-risk-of-create-or-replace-c86e5b74f4b5?source=rss----34b6daafc07---4": "2026-12-19T16:16:35.006422+00:00",
+  "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4": "2026-12-19T16:16:35.006422+00:00"
 }
