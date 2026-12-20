@@ -1,9 +1,4 @@
 {
-  "https://arxiv.org/abs/2611.23629": "2026-11-19T19:45:34.642989+00:00",
-  "https://medium.com/snowflake/snowflake-is-moving-the-database-boundary-why-postgres-openflow-and-agents-matter-more-together-a2331da1a745?source=rss----34b6daafc07---4": "2026-11-19T19:45:34.642989+00:00",
-  "https://medium.com/snowflake/from-prompts-to-management-reports-snowflake-html-reports-with-coco-2febecfc5e8c?source=rss----34b6daafc07---4": "2026-11-19T19:45:34.642989+00:00",
-  "https://www.databricks.com/blog/how-aumovio-centralized-ai-access-databricks-unity-gateway": "2026-11-19T19:45:34.642989+00:00",
-  "https://huggingface.co/blog/moe-expert-streaming": "2026-11-19T19:45:34.642989+00:00",
   "https://medium.com/snowflake/build-a-real-time-kinesis-to-snowflake-iceberg-pipeline-with-snowpipe-streaming-high-performance-dd44dc9b7ce5?source=rss----34b6daafc07---4": "2026-11-20T19:26:24.965886+00:00",
   "https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer": "2026-11-20T19:26:24.965886+00:00",
   "https://arxiv.org/abs/2512.03389": "2026-11-20T19:26:24.965886+00:00",
@@ -88,5 +83,8 @@
   "https://www.databricks.com/blog/using-lakebase-make-lakebase-more-reliable": "2026-12-19T16:16:35.006422+00:00",
   "https://www.databricks.com/blog/how-we-swap-paxos-quorum-behind-every-lakebase-postgres-commit": "2026-12-19T16:16:35.006422+00:00",
   "https://medium.com/snowflake/snowflake-http-rules-the-hidden-risk-of-create-or-replace-c86e5b74f4b5?source=rss----34b6daafc07---4": "2026-12-19T16:16:35.006422+00:00",
-  "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4": "2026-12-19T16:16:35.006422+00:00"
+  "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4": "2026-12-19T16:16:35.006422+00:00",
+  "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia": "2026-12-20T16:31:44.945342+00:00",
+  "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate": "2026-12-20T16:31:44.945342+00:00",
+  "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one": "2026-12-20T16:31:44.945342+00:00"
 }
