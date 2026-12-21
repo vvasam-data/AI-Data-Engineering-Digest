@@ -1,11 +1,4 @@
 {
-  "https://medium.com/snowflake/build-a-real-time-kinesis-to-snowflake-iceberg-pipeline-with-snowpipe-streaming-high-performance-dd44dc9b7ce5?source=rss----34b6daafc07---4": "2026-11-20T19:26:24.965886+00:00",
-  "https://www.databricks.com/blog/genie-zeroops-now-public-beta-autonomous-agent-fixes-data-pipelines-lessons-80000-customer": "2026-11-20T19:26:24.965886+00:00",
-  "https://arxiv.org/abs/2512.03389": "2026-11-20T19:26:24.965886+00:00",
-  "https://arxiv.org/abs/2610.02363": "2026-11-20T19:26:24.965886+00:00",
-  "https://www.databricks.com/blog/genie-one-accuracy-why-curated-agents-need-governed-context": "2026-11-21T18:28:19.340722+00:00",
-  "https://medium.com/snowflake/do-you-still-need-airflow-for-snowflake-pipelines-an-honest-answer-from-someone-whos-run-both-0e8d4a5a9036": "2026-11-21T18:28:19.340722+00:00",
-  "https://www.databricks.com/blog/ai-architecture-patterns-regulated-industries": "2026-11-21T18:28:19.340722+00:00",
   "https://www.databricks.com/blog/announcing-general-availability-native-lakebase-postgres-sink-spark-structured-streaming": "2026-11-23T23:04:43.829819+00:00",
   "https://medium.com/snowflake/snowflake-coco-automations-a-data-health-email-that-arrives-before-your-execs-open-the-dashboard-778be870075e?source=rss----34b6daafc07---4": "2026-11-23T23:04:43.829819+00:00",
   "https://medium.com/snowflake/evaluating-ai-systems-in-production-on-snowflake-6fdac4f33988?source=rss----34b6daafc07---4": "2026-11-24T21:44:14.662987+00:00",
@@ -86,5 +79,8 @@
   "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4": "2026-12-19T16:16:35.006422+00:00",
   "https://www.databricks.com/blog/beyond-retrieval-improving-document-reasoning-databricks-and-nvidia": "2026-12-20T16:31:44.945342+00:00",
   "https://www.databricks.com/blog/most-underestimated-dataset-your-data-estate": "2026-12-20T16:31:44.945342+00:00",
-  "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one": "2026-12-20T16:31:44.945342+00:00"
+  "https://www.databricks.com/blog/context-enterprise-wide-project-not-departmental-one": "2026-12-20T16:31:44.945342+00:00",
+  "https://medium.com/snowflake/snowflake-decision-claude-haiku-near-sonnet-accuracy-for-entity-resolution-at-about-5-of-the-fab2a69019fe?source=rss----34b6daafc07---4": "2026-12-21T20:36:32.483459+00:00",
+  "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose": "2026-12-21T20:36:32.483459+00:00",
+  "https://arxiv.org/abs/2612.10198": "2026-12-21T20:36:32.483459+00:00"
 }
