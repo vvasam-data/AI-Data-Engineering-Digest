@@ -1,6 +1,4 @@
 {
-  "https://www.databricks.com/blog/announcing-general-availability-native-lakebase-postgres-sink-spark-structured-streaming": "2026-11-23T23:04:43.829819+00:00",
-  "https://medium.com/snowflake/snowflake-coco-automations-a-data-health-email-that-arrives-before-your-execs-open-the-dashboard-778be870075e?source=rss----34b6daafc07---4": "2026-11-23T23:04:43.829819+00:00",
   "https://medium.com/snowflake/evaluating-ai-systems-in-production-on-snowflake-6fdac4f33988?source=rss----34b6daafc07---4": "2026-11-24T21:44:14.662987+00:00",
   "https://www.databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents": "2026-11-24T21:44:14.662987+00:00",
   "https://medium.com/snowflake/my-automation-saw-the-broken-pipeline-it-didnt-see-the-decision-98dda7af4f6e?source=rss----34b6daafc07---4": "2026-11-24T21:44:14.662987+00:00",
@@ -83,9 +81,10 @@
   "https://medium.com/snowflake/snowflake-decision-claude-haiku-near-sonnet-accuracy-for-entity-resolution-at-about-5-of-the-fab2a69019fe?source=rss----34b6daafc07---4": "2026-12-21T20:36:32.483459+00:00",
   "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose": "2026-12-21T20:36:32.483459+00:00",
   "https://arxiv.org/abs/2612.10198": "2026-12-21T20:36:32.483459+00:00",
-  "https://medium.com/snowflake/too-many-ai-agents-snowflake-cowork-profiles-fix-that-part-1-97be0627b98b": "2026-12-22T18:31:16.868981+00:00",
-  "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371": "2026-12-23T18:25:57.546608+00:00",
+  "https://medium.com/snowflake/too-many-ai-agents-snowflake-cowork-profiles-fix-that-part-1-97be0627b98b": "2026-12-24T18:05:07.337100+00:00",
+  "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371": "2026-12-24T18:05:07.337100+00:00",
   "https://www.databricks.com/blog/production-ml-agentic-era-2026-review": "2026-12-22T18:31:16.868981+00:00",
   "https://arxiv.org/abs/2612.36815": "2026-12-23T18:25:57.546608+00:00",
-  "https://arxiv.org/abs/2612.37231": "2026-12-23T18:25:57.546608+00:00"
+  "https://arxiv.org/abs/2612.37231": "2026-12-23T18:25:57.546608+00:00",
+  "https://arxiv.org/abs/2612.38209": "2026-12-24T18:05:07.337100+00:00"
 }
