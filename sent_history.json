@@ -1,7 +1,4 @@
 {
-  "https://medium.com/snowflake/evaluating-ai-systems-in-production-on-snowflake-6fdac4f33988?source=rss----34b6daafc07---4": "2026-11-24T21:44:14.662987+00:00",
-  "https://www.databricks.com/blog/sharing-catalog-metadata-across-data-platforms-engines-and-agents": "2026-11-24T21:44:14.662987+00:00",
-  "https://medium.com/snowflake/my-automation-saw-the-broken-pipeline-it-didnt-see-the-decision-98dda7af4f6e?source=rss----34b6daafc07---4": "2026-11-24T21:44:14.662987+00:00",
   "https://medium.com/snowflake/from-scanned-homeowner-tax-records-to-a-governed-ai-agent-entirely-in-sql-8aa4b8fee8f0?source=rss----34b6daafc07---4": "2026-11-26T20:42:58.036234+00:00",
   "https://www.databricks.com/blog/rethinking-read-replicas-lakebase-architecture": "2026-11-26T20:42:58.036234+00:00",
   "https://medium.com/snowflake/we-sized-our-platforms-for-people-who-go-home-at-night-aab221d108bc?source=rss----34b6daafc07---4": "2026-12-01T00:40:01.194055+00:00",
@@ -86,5 +83,8 @@
   "https://www.databricks.com/blog/production-ml-agentic-era-2026-review": "2026-12-22T18:31:16.868981+00:00",
   "https://arxiv.org/abs/2612.36815": "2026-12-23T18:25:57.546608+00:00",
   "https://arxiv.org/abs/2612.37231": "2026-12-23T18:25:57.546608+00:00",
-  "https://arxiv.org/abs/2612.38209": "2026-12-24T18:05:07.337100+00:00"
+  "https://arxiv.org/abs/2612.38209": "2026-12-24T18:05:07.337100+00:00",
+  "https://arxiv.org/abs/2612.39776": "2026-12-25T18:05:14.390224+00:00",
+  "https://arxiv.org/abs/2612.26961": "2026-12-25T18:05:14.390224+00:00",
+  "https://medium.com/snowflake/salesforce-snowflake-integration-sync-data-both-ways-57f2b5e41347?source=rss----34b6daafc07---4": "2026-12-25T18:05:14.390224+00:00"
 }
